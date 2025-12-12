@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Milk Tea Order Form</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #fff0f5;
+            padding: 40px;
+        }
+        h1 {
+            color: #6b4c3b;
+        }
+        form {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            max-width: 500px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 6px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .checkbox-group {
+            margin-top: 10px;
+        }
+        .checkbox-group label {
+            font-weight: normal;
+        }
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #6b4c3b;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #54392f;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Milk Tea Order Form</h1>
+    <form action="connect.php" method="post">
+
+    <form action="/submit-order" method="post">
+        <label for="name">Customer Name:</label>
+        <input type="text" class="form-control" id="Customer name" name="Customer name" required/>
+
+        <label for="phone">Phone Number:</label>
+        <input type="text" class="form-control" id="Phone Number" name="Phone Number" required/>
+
+        <label for="flavor">Choose Your Flavor:</label>
+        <select id="flavor" name="Choose Your Flavor" required/>
+            <option value="">-- Select a flavor --</option>
+            <option value="classic">Classic Milk Tea</option>
+            <option value="taro">Taro Milk Tea</option>
+            <option value="matcha">Matcha Milk Tea</option>
+            <option value="wintermelon">Wintermelon Milk Tea</option>
+            <option value="okinawa">Okinawa Milk Tea</option>
+        </select>
+
+        <label for="size">Choose Size:</label>
+        <select id="size" name="Choose size" required/>
+            <option value="">-- Select a size --</option>
+            <option value="small">Small (12oz)</option>
+            <option value="medium">Medium (16oz)</option>
+            <option value="large">Large (22oz)</option>
+        </select>
+
+        <label>Toppings (Optional):</label>
+        <div class="checkbox-group">
+            <label><input type="checkbox" name="toppings[]" value="pearls"> Pearls</label><br>
+            <label><input type="checkbox" name="toppings[]" value="nata"> Nata de Coco</label><br>
+            <label><input type="checkbox" name="toppings[]" value="pudding"> Pudding</label><br>
+            <label><input type="checkbox" name="toppings[]" value="cheesefoam"> Cheese Foam</label>
+        </div>
+
+        <label for="sugar">Sugar Level:</label>
+        <select id="sugar" name="Sugar Level" required/>
+            <option value="">-- Select sugar level --</option>
+            <option value="100%">100%</option>
+            <option value="75%">75%</option>
+            <option value="50%">50%</option>
+            <option value="25%">25%</option>
+            <option value="0%">No Sugar</option>
+        </select>
+
+        
+        <label for="ice"> Ice:</label>
+        <select id="ice" name="Ice" required/>
+             <option value="">-- select ice level --</option>
+            <option value="Regular">Regular</option>
+            <option value="less ice">less ice</option>
+            <option value="no ice">no ice</option>
+            
+        </select>
+
+
+        <label for="Price"> Price:</label>
+        <select id="price" name="Price" required/>
+             <option value="">-- milktea price --</option>
+            <option value="classic">100</option>
+            <option value="taro">60</option>
+            <option value="matcha">50</option>
+             <option value="wintermelon">80</option>
+             <option value="okinawa">70</option>
+
+         </select>
+
+
+
+
+
+        <label for="notes">Special Instructions:</label>
+        <textarea id="notes" name="notes" rows="4" placeholder="e.g. No straw, extra pearls..."></textarea>
+
+        <button type="submit">Submit Order</button>
+    </form>
+
+</body>
+</html>

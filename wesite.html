@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberpunk Website</title>
+    <style>
+        /* ===== Cyberpunk Colors ===== */
+        :root {
+            --bg-dark: #0a0a0f;
+            --neon-pink: #ff00ff;
+            --neon-cyan: #00ffff;
+            --neon-purple: #8a2be2;
+            --text-light: #e0e0ff;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            text-align: center;
+        }
+
+        header {
+            padding: 40px 0;
+            font-size: 2.5em;
+            text-shadow: 0px 0px 8px var(--neon-pink), 0px 0px 16px var(--neon-cyan);
+        }
+
+        nav a {
+            color: var(--neon-cyan);
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 1.1em;
+            text-shadow: 0 0 8px var(--neon-cyan);
+        }
+        nav a:hover {
+            color: var(--neon-pink);
+            text-shadow: 0 0 12px var(--neon-pink), 0 0 20px var(--neon-cyan);
+        }
+
+        .section {
+            padding: 60px 20px;
+        }
+
+        .neon-btn {
+            display: inline-block;
+            margin: 10px;
+            padding: 14px 30px;
+            font-size: 1.2em;
+            color: var(--neon-pink);
+            background: none;
+            border: 2px solid var(--neon-pink);
+            text-shadow: 0 0 8px var(--neon-pink);
+            cursor: pointer;
+            transition: 0.3s ease-in-out;
+            text-decoration: none;
+        }
+        .neon-btn:hover {
+            color: var(--neon-cyan);
+            border-color: var(--neon-cyan);
+            box-shadow:
+                0 0 8px var(--neon-cyan),
+                0 0 16px var(--neon-cyan),
+                0 0 24px var(--neon-pink);
+        }
+
+        footer {
+            margin-top: 50px;
+            padding: 20px;
+            font-size: 0.9em;
+            border-top: 1px solid var(--neon-purple);
+        }
+    </style>
+</head>
+<body>
+
+    <header>JM WEB</header>
+
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#contact">CONTACT</a>
+    </nav>
+
+    <div class="section" id="home">
+        <h2>Welcome to the Future</h2>
+        <p>Explore the Cyberverse Project files below:</p>
+
+        <a href="jm.html" class="neon-btn">STORY OF THE BOOK</a>
+        <a href="www.html" class="neon-btn">RECIPE</a>
+        <a href="eee.html" class="neon-btn">ORDER FORM</a>
+        <a href="acticvity4.html" class="neon-btn">BIKE</a>
+    </div>
+
+    <div class="section" id="about">
+        <h2>About This Site</h2>
+        <p>MY PERSONAL ACTIVITY.</p>
+    </div>
+
+    <div class="section" id="contact">
+        <h2>Contact</h2>
+        <p>	MAGBANUA JERALD M.</p>
+		<p>	09564788351</p>
+		<p>magbanuajerald@gmail.com</p>
+    </div>
+
+    <footer>© 2025 Cyberpunk Vision</footer>
+
+</body>
+</html>
